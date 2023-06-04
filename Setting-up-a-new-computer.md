@@ -7,9 +7,9 @@ Password: check whiteboard in B171
 
 ## Disable automatic actions
 
-Disable the sleep / hibernate settings.
+Disable the sleep / hibernate actions.
 
-Enable all remote desktop permissions.
+Grant all remote desktop permissions.
 
 Also [disable windows update using the group policy editor](https://www.easeus.com/todo-backup-resource/how-to-stop-windows-10-from-automatically-update.html#part2).
 
