@@ -7,11 +7,11 @@ Password: check whiteboard in B171
 
 ## Disable automatic actions
 
-Disable sleep or hibernate on the computer if it will be used to control instruments.
+Disable the sleep / hibernate settings.
 
-Allow remote desktop into the computer.
+Enable all remote desktop permissions.
 
-Also [disable windows update using the group policy editor](https://www.easeus.com/todo-backup-resource/how-to-stop-windows-10-from-automatically-update.html#part2) because windows updates cause unexpected restarts (even during experiments!).
+Also [disable windows update using the group policy editor](https://www.easeus.com/todo-backup-resource/how-to-stop-windows-10-from-automatically-update.html#part2).
 
 Go to Microsoft Store - Settings - turn off "Updates apps automatically".
 
