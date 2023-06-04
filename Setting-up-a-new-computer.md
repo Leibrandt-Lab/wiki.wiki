@@ -1,6 +1,6 @@
 ## User setup
 
-Don't sign in at startup, make an offline account.
+Don't sign in to a Microsoft account at startup, make an offline account instead.
 
 Username: Dirac\
 Password: check whiteboard in B171
