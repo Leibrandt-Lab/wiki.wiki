@@ -13,7 +13,7 @@ Also [disable windows update using the group policy editor](https://www.easeus.c
 
 Go to Microsoft Store - Settings - turn off "Updates apps automatically".
 
-Finally, grant all remote desktop permissions. This is necessary e.g. for computers in the cloud which are not connected to monitors.
+Grant all remote desktop permissions. This is necessary e.g. for computers in the cloud which are not connected to monitors.
 
 ## Local or isolated network
 
