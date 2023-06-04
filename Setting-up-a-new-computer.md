@@ -1,11 +1,11 @@
-# User setup
+## User setup
 
 Don't sign in at startup, make an offline account.
 
 Username: dirac
 Password: check whiteboard in B171
 
-# Disable automatic actions
+## Disable automatic actions
 
 Disable sleep or hibernate on the computer if it will be used to control instruments.
 
