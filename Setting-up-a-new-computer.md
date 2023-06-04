@@ -2,7 +2,7 @@
 
 Don't sign in at startup, make an offline account.
 
-Username: dirac
+Username: dirac\
 Password: check whiteboard in B171
 
 ## Disable automatic actions
