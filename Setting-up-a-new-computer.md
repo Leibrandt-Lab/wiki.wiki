@@ -9,11 +9,11 @@ Password: check whiteboard in B171
 
 Disable the sleep / hibernate actions.
 
-Grant all remote desktop permissions.
-
 Also [disable windows update using the group policy editor](https://www.easeus.com/todo-backup-resource/how-to-stop-windows-10-from-automatically-update.html#part2).
 
 Go to Microsoft Store - Settings - turn off "Updates apps automatically".
+
+Finally, grant all remote desktop permissions. This is necessary e.g. for computers in the cloud which are not connected to monitors.
 
 ## Local or isolated network
 
