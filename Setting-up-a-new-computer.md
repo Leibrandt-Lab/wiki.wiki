@@ -70,6 +70,7 @@ Add the following as environment variables. We are not allowed to ask LabRAD why
 - `LABRAD_TLS`: `off`
 - `LABRAD_TLS_PORT`: `7643`
 - `LABRAD_TLS_REQUIRED`: `off`
+- `PYTHONPATH`: `C:\Users\Dirac\code`
 
 ### LabRAD web interface
 
