@@ -21,9 +21,9 @@ Connect the computer to the local network (physically, using an ethernet cable).
 
 ## Google Drive
 
-Download [Drive for desktop](https://www.google.com/drive/download/). If this is a shared computer, use the following to log in.
+Download [Drive for desktop](https://www.google.com/drive/download/). If this is a shared computer, use the following credentials to log in.
 
-Email: thorium.throwaway@gmail.com
+Email: thorium.throwaway@gmail.com\
 Password: refer to B171 whiteboard
 
 The lab-wide general purpose shared drive is called labwide.
