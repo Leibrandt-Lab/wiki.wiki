@@ -56,8 +56,7 @@ Running `C:\Users\Dirac\.venv\code3\Scripts\activate` will activate the code3 en
 
 ## LabRAD
 
-Place `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` in the `C:\Program Files` directory. Install [Java](https://www.java.com/en/download/). 
-Install the version of Chromium provided. Pip install `pylabrad` and `twisted` with the `code3` environment active.
+Copy `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` from `labwide\Software\LabRAD` into the `C:\Program Files` directory. Install [Java](https://www.java.com/en/download/). Install the version of Chromium in `labwide\Software\LabRAD`. Pip install `pylabrad` and `twisted` with the `code3` environment active.
 
 ### LabRAD environment variables
 
