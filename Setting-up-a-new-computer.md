@@ -45,7 +45,7 @@ Use Microsoft Store to install [Python 3.10](https://www.microsoft.com/store/pro
 
 ### Virtual environment
 
-Use the [venv](https://docs.python.org/3/library/venv.html) package to create a virtual environment called `code3` by running the following code in a command prompt window.
+Use the [venv](https://docs.python.org/3/library/venv.html) package to create a virtual environment named `code3` by running the following code in a command prompt window.
 
 ```
 cd C:\Users\Dirac
