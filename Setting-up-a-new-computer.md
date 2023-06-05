@@ -47,8 +47,10 @@ Use Microsoft Store to install [Python 3.10](https://www.microsoft.com/store/pro
 
 Use the [venv](https://docs.python.org/3/library/venv.html) package to create a virtual environment called `code3` by running the following code in a command prompt window.
 
-```cd C:\Users\Dirac
-python -m venv .venv/code3```
+```
+cd C:\Users\Dirac
+python -m venv .venv/code3
+```
 
 Running `C:\Users\scientist\.venv\jlab\Scripts\activate` will activate the code3 environment. For convenience, make an environment variable named code3 with the value `C:\Users\scientist\.venv\jlab\Scripts\activate`. Running `%code3%` in a new command prompt window will activate the environment.
 
