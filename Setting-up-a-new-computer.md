@@ -52,7 +52,7 @@ cd C:\Users\Dirac
 python -m venv .venv/code3
 ```
 
-Running `C:\Users\scientist\.venv\jlab\Scripts\activate` will activate the code3 environment. For convenience, make an environment variable named code3 with the value `C:\Users\scientist\.venv\jlab\Scripts\activate`. Running `%code3%` in a new command prompt window will activate the environment.
+Running `C:\Users\Dirac\.venv\code3\Scripts\activate` will activate the code3 environment. For convenience, make an environment variable named code3 with the value `C:\Users\Dirac\.venv\code3\Scripts\activate`. Running `%code3%` in a new command prompt window will activate the environment.
 
 ## LabRAD
 
