@@ -80,4 +80,5 @@ The LabRAD web browser interface is accessible in a Chromium window at `localhos
 Install [Visual Studio Code](https://code.visualstudio.com/). 
 
 1. Under Extensions install the Python extension. 
-2. Under Command Palette (Ctrl-Shift-P) [select the python interpreter](https://code.visualstudio.com/docs/python/environments#_select-and-activate-an-environment) to `jlab`. 
+2. "Open" the code folder in the explorer for modules to show up correctly.
+3. From the File tab, open Preferences - Settings. Search for venv and use `C:\Users\Dirac\.venv` as the venv path. Use `C:\Users\Dirac\.venv\code3\Scripts\python.exe` as the default interpreter path.
