@@ -75,7 +75,7 @@ Add the following as environment variables. We are not allowed to ask LabRAD why
 
 The LabRAD web browser interface is accessible in a Chromium window at `localhost:7667` upon running `scalabrad-0.8.3\bin\labrad.bat` and `scalabrad-web-server-2.0.5\bin\labrad.bat`.
 
-The login credentials for LabRAD are just blank.
+The password for the LabRAD web browser interface is the LABRADPASSWORD environment variable (or blank in some cases). The username is blank. 
 
 ## Visual Studio Code
 
