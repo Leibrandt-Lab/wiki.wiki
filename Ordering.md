@@ -1,0 +1,35 @@
+# Two ways to order
+Orders can be placed either via p-card (procurement card, issued to PIs individually) or the ordering portal at [orders.pa.ucla.edu](orders.pa.ucla.edu). p-cards are basically credit cards you use like any ordinary credit card. p-cards are limited to a total expenditure of 5k per day and 2.5k per supplier per day (IIRC). Dave has yet to be issued a p-card.
+
+# Ordering procedure
+
+## Accessing the ordering portal
+You will need to be on campus or connected to the campus VPN to access the portal website. An account with the physics department is necessary to log in. Craig Murayama (murayama@physics.ucla.edu) is the person to get in touch with if you'd like one made. Alternatively, you may use Asad's login credentials: username `asad` with password `onyx-wafer-baggage`. It is best to have a look at the order together before we submit it in this case.
+
+## Orders below 5k
+Orders below 5k require no special effort. Complete the "Create New Order" form on the ordering portal and submit. Refer to `minicircuits.pdf` or `thorlabs.pdf` in `labwide\Ordering\Examples`. You may fill the "Order Justification" field with a brief description of what is to be ordered. Note that, for some suppliers, you may provide a link to the cart instead of entering items individually. This is true for McMaster, Thorlabs, and L-Com, among others. For Amazon orders, insert items as links in the "Remarks" field. If there are too many links to list, you may include them as a .txt file. Dave's fund manager is Himasha Dissanayake (cell: 619-253-7623, e-mail: himasha@physics.ucla.edu). He is very helpful and the person to go to with questions about the ordering process (especially for big ticket items above 10k).
+
+## Orders above 5k but under 10k
+Orders above 5k but below 10k only require you to enter a more detailed justification. In the "Order Justification" field, answer the following questions:
+1) What are you buying?
+2) Why are you buying it?
+3) Why this vendor?
+4) What will happen to your research if you won't buy it?
+
+Refer to `cleanair.pdf` for an example of an order above 5k but below 10k. I have been advised by Himasha to avoid scientific vocabulary and answer the questions listed in as non-technical a way as possible. This is because orders >5k are processed by central (non-physics) purchasing.
+
+## Orders above 10k
+See `idealvac.pdf`. In this case, you are required to fill out an SSPR form, `SSPR.pdf` in `labwide\Ordering\Forms`, and attach this to the portal submission. The `444025-LB-69314` fund (startup) is non-federal. It is most common to go down the "Sole Source" route, which requires (1) justifying a reasonable price by including several quotations for similar products and (2) twisting words to where it seems this is the only supplier capable of meeting our needs. In the fair and reasonable price textbox, answer the following questions: (1) how much does such a product typically cost based on quotations, and (2) why are other products (e.g. those in the provided quotes) unable to satisfy our needs. The second question is to be answered in simple terms, i.e. refrain from including technical terms. The sole source text box should contain answers to the the four questions listed in the previous section. Besides this, add the following sentence: "we could only find this unique (product) through (supplier) and (product) is needed for (purpose)" or something along those lines.
+
+You should also submit a partial tax exemption form, see `PartialExemption.pdf` and the example `PartialExemption_idealvac.pdf`. Ask the vendor if they are registered to collect CA tax and whether they require an exemption certificate. The answer to both of these questions is typically no for vendors based outside of California.
+
+# Ordering process
+
+Once an order is submitted on the portal, it is approved by Dave then by Himasha and sent onto physics or central purchasing. Physics purchasing typically takes 1-2 days to get to your order. Central purchasing takes longer, but less than a week in general. If the order is sent to physics purchasing, either the products are purchased on your behalf using a credit card (best case scenario) or a purchase order is sent to the sales email of the vendor. In the latter case, it is **your responsibility** to follow up to make sure the purchase order email was received by the vendor and that there were no hold-ups otherwise. If you leave this to the purchasing employee (typically Victor Le in the physics purchasing department), you may find that several weeks later no progress was made on the order e.g. because an email was missed. Typically vendors will respond to the PO email or acknowledge the order otherwise within 1-2 days of receiving the purchase order email. If they have not done so within that timeframe, follow up with the vendor directly.
+
+# Other useful information
+Furniture is to be ordered only from [approved vendors](https://staff.purchasing.ucla.edu/Portal/app/agreements/agreementsummary.aspx).
+
+Do not submit many-item orders of >5k -- if possible, place orders for <5k carts spaced by a day or so (wait till the previous order gets through Himasha). Purchasing is not aware of (or at least does not police) drafts of orders.
+
+McMaster has very nearly all 8020 and unistrut parts (at a slight premium, ranging from 10% to 100%). If you can wait and the order is large, use 8020.com or find a unistrut supplier.
