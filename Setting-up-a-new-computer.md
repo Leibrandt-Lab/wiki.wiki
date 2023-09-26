@@ -45,7 +45,7 @@ Use Microsoft Store to install [Python 3.10](https://www.microsoft.com/store/pro
 
 ### Virtual environment
 
-Use the [venv](https://docs.python.org/3/library/venv.html) package to create a virtual environment named `code3` by running the following code in a command prompt window.
+Use the [venv](https://docs.python.org/3/library/venv.html) package to create a virtual environment named `code3` by running the following code in a command prompt window. 
 
 ```
 cd C:\Users\Dirac
@@ -56,7 +56,7 @@ Running `C:\Users\Dirac\.venv\code3\Scripts\activate` will activate the code3 en
 
 ## LabRAD
 
-Copy `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` from `labwide\Software\LabRAD` into the `C:\Program Files` directory. Install [Java](https://www.java.com/en/download/). Install the version of Chromium in `labwide\Software\LabRAD`. Pip install `pylabrad` and `twisted` with the `code3` environment active.
+Copy `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` from `labwide\Software\LabRAD` into the `C:\Program Files` directory. Install [Java](https://www.java.com/en/download/). Install the version of Chromium in `labwide\Software\LabRAD`. Pip install `pylabrad` and `twisted` with the `code3` environment active. (It is best to first upgrade pip by running `pip install --upgrade pip`.)
 
 ### LabRAD environment variables
 
