@@ -41,22 +41,7 @@ Please use your own GitHub account to create branches and pull requests. This Gi
 
 ## Python
 
-<!---
-## Python
-
-Use Microsoft Store to install [Python 3.10](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5).
-
-### Virtual environment
-
-Use the [venv](https://docs.python.org/3/library/venv.html) package to create a virtual environment named `code3` by running the following code in a command prompt window. 
-
-```
-cd C:\Users\Dirac
-python -m venv .venv/code3
-```
-
-Running `C:\Users\Dirac\.venv\code3\Scripts\activate` will activate the code3 environment. For convenience, make an environment variable named code3 with the value `C:\Users\Dirac\.venv\code3\Scripts\activate`. Running `%code3%` in a new command prompt window will activate the environment.
--->
+Download anaconda package manager from https://www.anaconda.com. Create a new virtual environment in python 3.1 called artiq.
 
 ## LabRAD
 
