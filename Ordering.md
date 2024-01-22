@@ -7,7 +7,7 @@ Orders can be placed either via p-card (procurement card, issued to PIs individu
 You will need to be on campus or connected to the campus VPN to access the portal website. An account with the physics department is necessary to log in. Craig Murayama (murayama@physics.ucla.edu) is the person to get in touch with if you'd like one made. Alternatively, you may use Asad's login credentials: username `asad` with password `onyx-wafer-baggage`. It is best to have a look at the order together before we submit it in this case.
 
 ## Orders below 5k
-Orders below 5k require no special effort. Complete the "Create New Order" form on the ordering portal and submit. Refer to `minicircuits.pdf` or `thorlabs.pdf` in `labwide\Ordering\Examples`. You may fill the "Order Justification" field with a brief description of what is to be ordered. Note that, for some suppliers, you may provide a link to the cart instead of entering items individually. This is true for McMaster, Thorlabs, and L-Com, among others. For Amazon orders, insert items as links in the "Remarks" field. If there are too many links to list, you may include them as a .txt file. Dave's fund manager is Himasha Dissanayake (cell: 619-253-7623, e-mail: himasha@physics.ucla.edu). He is very helpful and the person to go to with questions about the ordering process (especially for big ticket items above 10k).
+Orders below 5k require no special effort. Complete the "Create New Order" form on the ordering portal and submit. Refer to `minicircuits.pdf` or `thorlabs.pdf` in `labwide\Ordering\Examples`. You may fill the "Order Justification" field with a brief description of what is to be ordered. Note that, for some suppliers, you may provide a link to the cart instead of entering items individually. This is true for McMaster, Thorlabs, and L-Com, among others. For Amazon orders, insert items as links in the "Remarks" field. If there are too many links to list, you may include them as a .txt file. Dave's fund manager for the startup fund is Himasha Dissanayake (cell: 619-253-7623, e-mail: himasha@physics.ucla.edu). He is very helpful and the person to go to with questions about the ordering process (especially for big ticket items above 10k). Joey de los Reyes is the fund manager for the legit grant -- see below.
 
 ## Orders above 5k but under 10k
 Orders above 5k but below 10k only require you to enter a more detailed justification. In the "Order Justification" field, answer the following questions:
@@ -33,3 +33,21 @@ Furniture is to be ordered only from [approved vendors](https://staff.purchasing
 Do not submit many-item orders of >5k -- if possible, place orders for <5k carts spaced by a day or so (wait till the previous order gets through Himasha). Purchasing is not aware of (or at least does not police) drafts of orders.
 
 McMaster has very nearly all 8020 and unistrut parts (at a slight premium, ranging from 10% to 100%). If you can wait and the order is large, use 8020.com or find a unistrut supplier.
+
+
+# FAUs
+
+Startup: 404025-LB-69314
+
+Legit grant: 444025-LB-22675-ion-03
+
+From Joey (de los Reyes):
+
+```
+Prof Leibrandt and Asad and other members of the research group ordering on this account,
+
+Please indicate on the account FAU under "Project code" if the expense is "vuv", "cav", or "ion" related.
+Here is a sample account 444025-LB-22675-ion-03.
+Thank you.
+```
+
