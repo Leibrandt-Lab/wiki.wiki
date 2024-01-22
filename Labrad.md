@@ -1,1 +1,13 @@
 Labrad is great! (If you know how to use it.)
+
+### LabRAD servers
+
+Servers are written to...
+
+### LabRAD web interface
+
+The LabRAD web browser interface is accessible in a Chromium window at `localhost:7667` upon running `scalabrad-0.8.3\bin\labrad.bat` and `scalabrad-web-server-2.0.5\bin\labrad.bat`. These batch files should be in the program files directory (see the "Setting up a new computer" page).
+
+The password for the LabRAD web browser interface is the LABRADPASSWORD environment variable (or blank in some cases). The username is blank.
+
+The web interface serves a number of functions. Perhaps the most important is it allows one to turn on and off servers: `http://localhost:7667/nodes`. This interface is only a convenience: one may run servers in an anaconda prompt by activating the artiq environment and running `python path_to_server/server.py`.
