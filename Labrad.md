@@ -2,7 +2,7 @@ Labrad is great! (If you know how to use it.)
 
 ### LabRAD servers
 
-Servers are written to...
+Labrad servers are python classes that inherit from the `LabradServer` class. 
 
 ### LabRAD web interface
 
