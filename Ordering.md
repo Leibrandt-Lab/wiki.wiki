@@ -13,6 +13,27 @@ Knudsen Hall RM 1 129 \
 Los Angeles CA 90095\
 Attn: Asad Contractor
 
+If asked for an account number / billing information for electronic fund transfer, provide the following information:
+
+Payee (Bank Account Name): The Regents of the University of California, Los Angeles\
+Institution Address Registered with the Bank:\
+10920 Wilshire Blvd, Suite 500\
+Los Angeles, CA 90024
+
+TIN/EIN: 95-6006143\
+Bank Name: Bank of America\
+Bank Address:\
+Global Client Services, CA4-701-10-57\
+Building A, 10th Floor\
+1655 Grant Street\
+Concord, CA 94520
+
+Account type: Checking\
+Bank Account Number: 1291641019\
+ACH Routing Number: 121000358\
+Wires Routing Number: 026009593\
+SWIFT Code (for international transfers): BOFAUS3N
+
 # Two ways to order
 Orders can be placed either via p-card (procurement card, issued to PIs individually) or the ordering portal at [orders.pa.ucla.edu](orders.pa.ucla.edu). p-cards are basically credit cards you use like any ordinary credit card. p-cards are limited to a total expenditure of 5k per day and 2.5k per supplier per day (IIRC). Dave has yet to be issued a p-card.
 
