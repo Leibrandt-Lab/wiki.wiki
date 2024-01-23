@@ -7,10 +7,10 @@ Accounts Payable, 5th Floor\
 Los Angeles CA 90024-6502
 
 **Ship To:**\
-University of California, Los Angeles\
-10920 Wilshire Boulevard\
-Accounts Payable, 5th Floor\
-Los Angeles CA 90024-6502\
+
+475 Portola Plaza \
+Knudsen Hall RM 1 129 \
+Los Angeles CA 90095\
 Attn: Asad Contractor
 
 # Two ways to order
