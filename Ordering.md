@@ -1,15 +1,23 @@
 # Billing and shipping addresses
 
 Bill To:
+
 University of California, Los Angeles
+
 10920 Wilshire Boulevard
+
 Accounts Payable, 5th Floor
+
 Los Angeles CA 90024-6502
 
 Ship To:
+
 University of California, Los Angeles
+
 10920 Wilshire Boulevard
+
 Accounts Payable, 5th Floor
+
 Los Angeles CA 90024-6502
 Attn: Asad Contractor
 
