@@ -1,17 +1,17 @@
 # Billing and shipping addresses
 
-*Bill To:*\
+**Bill To:**\
 University of California, Los Angeles\
 10920 Wilshire Boulevard\
 Accounts Payable, 5th Floor\
 Los Angeles CA 90024-6502\
 
-*Ship To:*\
+**Ship To:**\
 University of California, Los Angeles\
 10920 Wilshire Boulevard\
 Accounts Payable, 5th Floor\
 Los Angeles CA 90024-6502\
-Attn: Asad Contractor\
+Attn: Asad Contractor
 
 # Two ways to order
 Orders can be placed either via p-card (procurement card, issued to PIs individually) or the ordering portal at [orders.pa.ucla.edu](orders.pa.ucla.edu). p-cards are basically credit cards you use like any ordinary credit card. p-cards are limited to a total expenditure of 5k per day and 2.5k per supplier per day (IIRC). Dave has yet to be issued a p-card.
