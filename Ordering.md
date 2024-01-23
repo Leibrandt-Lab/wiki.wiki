@@ -6,7 +6,7 @@ University of California, Los Angeles\
 Accounts Payable, 5th Floor\
 Los Angeles CA 90024-6502
 
-**Ship To:**\
+**Ship To:**
 
 475 Portola Plaza \
 Knudsen Hall RM 1 129 \
