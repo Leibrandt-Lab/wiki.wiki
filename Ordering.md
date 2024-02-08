@@ -64,7 +64,7 @@ You should also submit a partial tax exemption form, see `PartialExemption.pdf` 
 Once an order is submitted on the portal, it is approved by Dave then by Himasha and sent onto physics or central purchasing. Physics purchasing typically takes 1-2 days to get to your order. Central purchasing takes longer, but less than a week in general. If the order is sent to physics purchasing, either the products are purchased on your behalf using a credit card (best case scenario) or a purchase order is sent to the sales email of the vendor. In the latter case, it is **your responsibility** to follow up to make sure the purchase order email was received by the vendor and that there were no hold-ups otherwise. If you leave this to the purchasing employee (typically Victor Le in the physics purchasing department), you may find that several weeks later no progress was made on the order e.g. because an email was missed. Typically vendors will respond to the PO email or acknowledge the order otherwise within 1-2 days of receiving the purchase order email. If they have not done so within that timeframe, follow up with the vendor directly.
 
 # Other useful information
-Furniture is to be ordered only from [approved vendors](https://staff.purchasing.ucla.edu/Portal/app/agreements/agreementsummary.aspx).
+Furniture is to be ordered only from [approved vendors](https://purchasing.ucla.edu/strategic-sourcing/contracts).
 
 Do not submit many-item orders of >5k -- if possible, place orders for <5k carts spaced by a day or so (wait till the previous order gets through Himasha). Purchasing is not aware of (or at least does not police) drafts of orders.
 
