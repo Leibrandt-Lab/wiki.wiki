@@ -45,5 +45,5 @@ You will have 90 days from the time you make the tag to submit it for disposal.
 
 **Step 4:** "Save and Print", you can also save the tag as a template for future use
 
-# WASTe Pickup
+# Chemical Waste Pickup
 The hazardous chemical waste pick up is a routine service provided for research laboratories on UCLA campus. The current pickup schedule can be found [here](https://ehs.ucla.edu/waste/services/hazardous-waste-schedule). At the time of writing this wiki page, pickup at Knudsen Hall was on Fridays from 10:15 - 10:45 AM at Physics Receiving.
