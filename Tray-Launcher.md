@@ -1,0 +1,3 @@
+[Tray Launcher](https://pypi.org/project/tray-launcher/) is a python package developed by Andrew Jayich's lab that makes it easy to manage terminal scripts when running bat files. Simply typing `launcher run` into a terminal window will make the Tray Launcher icon appear in the taskbar. It is possible to load / run / stop / restart bat scripts by right clicking the icon in the taskbar.
+
+![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/a4e11f77-89f9-4000-801a-1785ee0483c9)
