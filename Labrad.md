@@ -12,3 +12,4 @@ The password for the LabRAD web browser interface is the LABRADPASSWORD environm
 
 The web interface serves a number of functions. Perhaps the most important is it allows one to run and stop servers: `http://localhost:7667/nodes`. This interface is only a convenience: one may run servers in an anaconda prompt by activating the artiq environment (or in an ordinary command prompt in the case of a local python install) and running `python path_to_server/server.py`.
 
+
