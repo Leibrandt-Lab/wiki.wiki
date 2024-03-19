@@ -27,7 +27,7 @@ while True:
     ...
 ```
 
-While this is perfectly executable python code, it is slower than is strictly necessary. The `device1.get_temp()` call takes ages to return a result because your ADCs are so slow and blocks the second feedback sequence (addressing the second device) from executing. This is called blocking code or a blocking call. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's deferred construct allows. In particular, we write the `get_temp` function to return a deferred (see inlineCallbacks later) as follows.
+While this is perfectly executable python code, it is slower than is strictly necessary. The `device1_get_temp()` call takes ages to return a result because your ADCs are slow and blocks the second feedback sequence (addressing the second device) from executing. This is called a blocking call or blocking code. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's deferred construct allows. In particular, we write the `get_temp` function to return a deferred (see inlineCallbacks later).
 
 ```
 while True:
@@ -41,7 +41,7 @@ while True:
     ...
 ```
 
-The deferred `T1_def` can be thought of as a placeholder for the ADC's temperature reading. The script runs `T1_def = device1_get_temp()` without waiting for a response from the ADC and schedules the next couple of lines to run when the ADC actually returns a temperature reading, allowing the executor to proceed to the following lines of code. The 
+The deferred `T1_def` can be thought of as a placeholder for the ADC's temperature reading. The script runs `T1_def = device1_get_temp()` without waiting for a response from the ADC and schedules the next couple of lines to run when the ADC finally returns a temperature reading. This allows twisted's director (called the reactor) to proceed to the following lines of code without delay and thereby request temperature readings from many devices in quick succession. When the first ADC returns a temperature reading, it is said the deferred "fires" and the twisted's reactor promptly runs the associated callback (or callback chain) before continuing on. The advantage of querying each slow-to-return ADC simultaneously is clear -- we are *waiting in parallel*. The power of this approach is really in the context of communicating with many different devices all at once.
 
 The `inlineCallbacks` decorator is explained best in the [twisted documentation] (https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). 
 
