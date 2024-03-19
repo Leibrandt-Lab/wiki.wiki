@@ -6,7 +6,11 @@ Labrad servers are python classes that inherit from the `LabradServer` class. Th
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/ae4e2e82-bd03-4291-b927-276f06125ed7)
 
-Servers are the fundamental object of labrad. The simplest and most explicit example at hand is the `DlcBaseServer` below. From `labrad.server` we import the `LabradServer` base class and the `setting` decorator. From the `twisted` module we import the `inlineCallbacks` decorator and the `returnValue` function.
+Servers are the fundamental object of labrad. The simplest and most transparent example is `dlc_base_server`. From `labrad.server` we import the `LabradServer` base class and the `setting` decorator. From the `twisted` module we import the `inlineCallbacks` decorator and the `returnValue` function. 
+
+Labrad runs on the `twisted` module under the hood. `twisted` facilitates asynchronous, callback-based programming, where instead of having blocking code in your program or using threads to run blocking code, you have functions that return immediately and then begin a callback chain when data is available. 
+
+The `inlineCallbacks` decorator is explained best in the [twisted documentation] (https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). 
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/308d9082-490f-4dbe-9a4f-c8962f1d01d5)
 
