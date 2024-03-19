@@ -27,7 +27,7 @@ while True:
     ...
 ```
 
-While this is perfectly executable python code, it is slower than is strictly necessary. The `device1_get_temp()` call takes ages to return a result because your ADCs are slow and blocks the second feedback sequence (addressing the second device) from executing. This is called a blocking call or blocking code. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's [deferred](https://docs.twistedmatrix.com/en/stable/core/howto/defer.html) construct allows. In particular, we write the `get_temp` function to return a deferred (see inlineCallbacks later).
+While this is perfectly executable python code, it is slower than is strictly necessary. The `device1_get_temp()` call takes ages to return a result because your ADCs are slow and blocks the second feedback sequence (addressing the second device) from executing. This is called a blocking call or blocking code. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's [deferred](https://docs.twistedmatrix.com/en/stable/core/howto/defer.html) construct allows. In particular, we write the `get_temp` function to return a deferred (see `inlineCallbacks` later).
 
 ```
 while True:
@@ -49,7 +49,7 @@ The simplest and most transparent example of a labrad server is `dlc_base_server
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/308d9082-490f-4dbe-9a4f-c8962f1d01d5)
 
-The `inlineCallbacks` decorator is best described in the [twisted documentation](https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). In short, the `inlineCallbacks` decorator allows one to write code around a deferred as though it is an ordinary variable. Do not be fooled: the deferred is being treated by the reactor in exactly the same way as the slow ADC example above. Importantly, `inlineCallbacks` always returns a deferred when fed a generator in the form of a yield, such that the reactor will treat the wrapped function asynchronously. This applies equally to the `setting` decorator which derives from inlineCallbacks. When returning values with either decorator, the `returnValue` function is preferred for clarity despite the fact that an ordinary `return` will work identically in python 3. (The motivated reader is encouraged to learn about Signals and ErrBacks.)
+The `inlineCallbacks` decorator is best described in the [twisted documentation](https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). In short, the `inlineCallbacks` decorator allows one to write code around a deferred as though it is an ordinary variable. Do not be fooled: the deferred is being treated by the reactor in exactly the same way as the slow ADC example above. Importantly, `inlineCallbacks` always returns a deferred when fed a generator in the form of a yield, such that the reactor will treat the wrapped function asynchronously. This applies equally to the `setting` decorator which derives from `inlineCallbacks`. When returning values with either decorator, the `returnValue` function is preferred for clarity despite the fact that an ordinary `return` will work identically in python 3. (The motivated reader is encouraged to learn about Signals and ErrBacks.)
 
 The setting decorator is reserved for frontend server functions. For example, we have a setting to get the current piezo voltage in `dlc_base_server`. It is possible to access settings / server functions through the labrad connection object as seen below.
 
