@@ -1,6 +1,6 @@
 Labrad is great! (If you know how to use it.) An operational understanding is sufficient for most purposes.
 
-### LabRAD servers
+## LabRAD servers
 
 Labrad servers are python classes that inherit from the `LabradServer` class. There are various "base" servers that inherit from `LabradServer`. These are meant to be derived from and should not be run directly, e.g. `serial_device_server`, `tcp_server`, or `hv500_base_server` (all located in `thorium\control\servers`). Servers that are meant to be run directly will have node information in a multiline comment above all the code, as shown below. The comment, although invisible to the python compiler, indicates that the server is to be loaded into the labrad web interface (see the following section).
 
@@ -14,7 +14,7 @@ The `inlineCallbacks` decorator is explained best in the [twisted documentation]
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/308d9082-490f-4dbe-9a4f-c8962f1d01d5)
 
-### LabRAD web interface
+## LabRAD web interface
 
 The labrad web browser interface is accessible in a Chromium window at `localhost:7667` upon running `scalabrad-0.8.3\bin\labrad.bat` and `scalabrad-web-server-2.0.5\bin\labrad.bat`. These batch files should be in the program files directory (see the "Setting up a new computer" page). To load servers into the interface, it is necessary to run a labrad node. This can all be automated in a single batch file:
 
