@@ -1,8 +1,8 @@
-Labrad is great! (If you know how to use it.)
+Labrad is great! (If you know how to use it.) An operational understanding is sufficient for most purposes.
 
 ### LabRAD servers
 
-Labrad servers are python classes that inherit from the `LabradServer` class. 
+Labrad servers are python classes that inherit from the `LabradServer` class. There are various "base" servers that inherit from `LabradServer` but are not meant to be run directly, only derived from, e.g. `serial_device_server`, `tcp_server`, or `hv500_base_server` (all located in `C:\Users\Dirac\code\thorium\control\servers`).
 
 ### LabRAD web interface
 
