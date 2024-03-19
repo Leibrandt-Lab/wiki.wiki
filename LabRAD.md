@@ -10,7 +10,23 @@ Servers are the fundamental object of labrad. The simplest and most transparent 
 
 ### Asynchronous programming
 
-Labrad runs on the `twisted` module under the hood. `twisted` facilitates asynchronous, callback-based programming, where instead of having blocking code in your program or using threads to run blocking code, you have functions that return immediately and then begin a callback chain when data is available. Let's parse that some. Imagine you are writing code to stabilize the temperature of five electronic devices. You command five very slow ADCs that read the temperature of each electronic device and five heating elements. 
+Labrad runs on the `twisted` module under the hood. `twisted` facilitates asynchronous, callback-based programming, where instead of having blocking code in your program or using threads to run blocking code, you have functions that return immediately and then begin a callback chain when data is available. Let's parse that some. 
+
+Imagine you are writing code to stabilize the temperature of three electronic devices. You command three very slow ADCs that read the temperature of each electronic device and three resistive heating elements. The simplest code would schematically resemble the following.
+
+```
+While True:
+    T1 = device1.get_temp()
+    I1 = current_from_temp(T1)
+    heater1.set_current(I1)
+
+    T2 = device1.get_temp()
+    I2 = current_from_temp(T2)
+    heater1.set_current(I2)
+
+    ...
+
+```
 
 The `inlineCallbacks` decorator is explained best in the [twisted documentation] (https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). 
 
