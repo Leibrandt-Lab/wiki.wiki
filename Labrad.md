@@ -9,7 +9,17 @@ Labrad servers are python classes that inherit from the `LabradServer` class. Th
 
 ### LabRAD web interface
 
-The LabRAD web browser interface is accessible in a Chromium window at `localhost:7667` upon running `scalabrad-0.8.3\bin\labrad.bat` and `scalabrad-web-server-2.0.5\bin\labrad.bat`. These batch files should be in the program files directory (see the "Setting up a new computer" page).
+The LabRAD web browser interface is accessible in a Chromium window at `localhost:7667` upon running `scalabrad-0.8.3\bin\labrad.bat` and `scalabrad-web-server-2.0.5\bin\labrad.bat`. These batch files should be in the program files directory (see the "Setting up a new computer" page). To load servers into the interface, it is necessary to run a labrad node. All of this is done in the following bat file:
+
+```
+cd "C:\Program Files\scalabrad-0.8.3\bin"
+start labrad.bat
+cd "C:\Program Files\scalabrad-web-server-2.0.5\bin"
+start labrad-web.bat
+cd "C:\Users\Dirac\anaconda3\Scripts"
+call activate.bat
+CALL conda.bat activate artiq && start pythonw -m labrad.node -w "lab"
+```
 
 The password for the LabRAD web browser interface is the LABRADPASSWORD environment variable (or blank in some cases). The username is blank.
 
