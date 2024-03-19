@@ -27,7 +27,7 @@ while True:
     ...
 ```
 
-While this is perfectly executable python code, it is slower than is strictly necessary. The `device1_get_temp()` call takes ages to return a result because your ADCs are slow and blocks the second feedback sequence (addressing the second device) from executing. This is called a blocking call or blocking code. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's deferred construct allows. In particular, we write the `get_temp` function to return a deferred (see inlineCallbacks later).
+While this is perfectly executable python code, it is slower than is strictly necessary. The `device1_get_temp()` call takes ages to return a result because your ADCs are slow and blocks the second feedback sequence (addressing the second device) from executing. This is called a blocking call or blocking code. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's [deferred](https://docs.twistedmatrix.com/en/stable/core/howto/defer.html) construct allows. In particular, we write the `get_temp` function to return a deferred (see inlineCallbacks later).
 
 ```
 while True:
