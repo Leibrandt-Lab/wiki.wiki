@@ -2,7 +2,10 @@ Labrad is great! (If you know how to use it.) An operational understanding is su
 
 ### LabRAD servers
 
-Labrad servers are python classes that inherit from the `LabradServer` class. There are various "base" servers that inherit from `LabradServer` but are not meant to be run directly, only derived from, e.g. `serial_device_server`, `tcp_server`, or `hv500_base_server` (all located in `C:\Users\Dirac\code\thorium\control\servers`).
+Labrad servers are python classes that inherit from the `LabradServer` class. There are various "base" servers that inherit from `LabradServer`. These are meant to be derived from and should not be run directly, e.g. `serial_device_server`, `tcp_server`, or `hv500_base_server` (all located in `C:\Users\Dirac\code\thorium\control\servers`). Servers that are meant to be run directly will have node information in a comment above all the code, as shown below. The multiline comment, although invisible to the python compiler, indicates that the server is to be loaded into the labrad web interface (see the following section).
+
+![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/e5c056ad-e28a-4e74-8c5b-7c9835660af9)
+
 
 ### LabRAD web interface
 
