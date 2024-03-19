@@ -10,23 +10,38 @@ Servers are the fundamental object of labrad. The simplest and most transparent 
 
 ### Asynchronous programming
 
-Labrad runs on the `twisted` module under the hood. `twisted` facilitates asynchronous, callback-based programming, where instead of having blocking code in your program or using threads to run blocking code, you have functions that return immediately and then begin a callback chain when data is available. Let's parse that some. 
+Labrad runs on the twisted module under the hood. Twisted facilitates asynchronous, callback-based programming, where instead of having blocking code in your program or using threads to run blocking code, you have functions that return immediately and then begin a callback chain when data is available. Let's parse that some. 
 
-Imagine you are writing code to stabilize the temperature of three electronic devices. You command three very slow ADCs that read the temperature of each electronic device and three resistive heating elements. The simplest code would schematically resemble the following.
+Imagine you are writing code to stabilize the temperature of three electronic devices. You command three very slow ADCs that can read the temperature of each electronic device and a resistive heating element for each device. The simplest code would schematically resemble the following.
 
 ```
-While True:
-    T1 = device1.get_temp()
+while True:
+    T1 = device1_get_temp()
     I1 = current_from_temp(T1)
-    heater1.set_current(I1)
+    heater1_set_current(I1)
 
-    T2 = device1.get_temp()
+    T2 = device2_get_temp()
     I2 = current_from_temp(T2)
-    heater1.set_current(I2)
+    heater2_set_current(I2)
 
     ...
+```
+
+While this is perfectly executable python code, it is slower than is strictly necessary. The `device1.get_temp()` call takes ages to return a result because your ADCs are so slow and blocks the second feedback sequence (addressing the second device) from executing. This is called blocking code or a blocking call. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's deferred construct allows. In particular, we write the `get_temp` function to return a deferred (see inlineCallbacks later) as follows.
 
 ```
+while True:
+    T1_def = device1_get_temp()
+    T1_def.add_callback(current_from_temp)
+    T1_def.add_callback(heater1_set_current)
+
+    T2_def = device1_get_temp()
+    T2_def.add_callback(current_from_temp)
+    T2_def.add_callback(heater1_set_current)
+    ...
+```
+
+The deferred `T1_def` can be thought of as a placeholder for the ADC's temperature reading. The script runs `T1_def = device1_get_temp()` without waiting for a response from the ADC and schedules the next couple of lines to run when the ADC actually returns a temperature reading, allowing the executor to proceed to the following lines of code. The 
 
 The `inlineCallbacks` decorator is explained best in the [twisted documentation] (https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). 
 
