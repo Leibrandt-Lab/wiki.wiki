@@ -6,7 +6,7 @@ Labrad servers are python classes that inherit from the `LabradServer` class. Th
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/ae4e2e82-bd03-4291-b927-276f06125ed7)
 
-Servers are the fundamental object of labrad. The simplest and most transparent example is `dlc_base_server`. From `labrad.server` we import the `LabradServer` base class and the `setting` decorator. From the `twisted` module we import the `inlineCallbacks` decorator and the `returnValue` function.
+Servers are the fundamental object of labrad.
 
 ### Asynchronous programming and twisted
 
@@ -41,11 +41,28 @@ while True:
     ...
 ```
 
-The deferred `T1_def` can be thought of as a placeholder for the ADC's temperature reading. The script runs `T1_def = device1_get_temp()` without waiting for a response from the ADC and schedules the next couple of lines to run when the ADC finally returns a temperature reading. This allows twisted's director (called the reactor) to proceed to the following lines of code without delay and thereby request temperature readings from many devices in quick succession. When the first ADC returns a temperature reading, it is said the deferred "fires" and the twisted's reactor promptly runs the associated callback (or callback chain) before continuing on. The advantage of querying each slow-to-return ADC simultaneously is clear -- we are *waiting in parallel*. This approach is especially powerful in the case of a large number of slow ADCs or, better, in the case of many different lab devices communicating with a single PC simultaneously.
+The deferred `T1_def` can be thought of as a placeholder for the ADC's temperature reading. The script runs `T1_def = device1_get_temp()` without waiting for a response from the ADC and schedules the next couple of lines to run when the ADC returns a temperature reading. This allows twisted's director (called the reactor) to proceed to the following lines of code without delay and thereby request temperature readings from many devices in quick succession. When the first ADC finally returns a temperature reading, it is said the deferred "fires" and the twisted's reactor promptly runs the associated callback (or callback chain) before continuing on. The advantage of querying each slow-to-return ADC simultaneously is clear -- we are **waiting in parallel**. This approach is especially powerful in the case of a large number of slow ADCs or, better, in the case of many different lab devices communicating with a single PC simultaneously.
 
-The `inlineCallbacks` decorator is explained best in the [twisted documentation] (https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). 
+## Server Example
+
+The simplest and most transparent example of a labrad server is `dlc_base_server` in `thorium\control\servers`. From `labrad.server` we import the `LabradServer` base class and the `setting` decorator. From the `twisted` module we import the `inlineCallbacks` decorator and the `returnValue` function.
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/308d9082-490f-4dbe-9a4f-c8962f1d01d5)
+
+The `inlineCallbacks` decorator is best described in the [twisted documentation](https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). In short, the `inlineCallbacks` decorator allows one to write code around a deferred as though it is an ordinary variable. Do not be fooled: the deferred is being treated by the reactor in exactly the same way as the slow ADC example above. Importantly, `inlineCallbacks` always returns a deferred when fed a generator in the form of a yield, such that the reactor will treat the wrapped function asynchronously. This applies equally to the `setting` decorator which derives from inlineCallbacks. When returning values with either decorator, the `returnValue` function is preferred for clarity despite the fact that an ordinary `return` will work identically in python 3. (The motivated reader is encouraged to learn about Signals and ErrBacks.)
+
+The setting decorator is reserved for frontend server functions. For example, we have a setting to get the current piezo voltage in `dlc_base_server`. It is possible to access settings / server functions through the labrad connection object as seen below.
+
+![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/73111448-9fcc-4643-9d8e-3fec3b14d381)
+
+Note the syntax for settings. For example, if I want to take a string as an input and return a float array, I would use 
+```
+@setting(2, var_str="s", returns='*v')
+def example_function(var_str):
+    ...
+```
+
+For more, refer to https://sourceforge.net/p/labrad/wiki/DataTypes/.
 
 ## Labrad web interface
 
@@ -65,4 +82,6 @@ In this case we run the node in the `artiq` anaconda environment. The password f
 
 The web interface serves a number of functions. Perhaps the most important is it allows one to run and stop servers: `http://localhost:7667/nodes`. This interface is only a convenience: one may run servers in an anaconda prompt by activating the artiq environment (or in an ordinary command prompt in the case of a local python install) and running `python path_to_server/server.py`.
 
+## Labrad's datavault and parametervault
 
+Labrad also has a framework for recording data and parameters upon running an experiment. It is yet to be seen whether we will use these functionalities or rely on the equivalents in artiq... There is also scriptscanner which is labrad's artiq_dashboard, but we might decide to run artiq experiments unless this is necessary -- not too hard to set up IIRC.
