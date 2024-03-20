@@ -2,8 +2,10 @@
 
 Don't sign in to a Microsoft account at startup, make an offline account instead.
 
-Username: dirac\
+Username: dirac (lowercase!)\
 Password: refer to B171 whiteboard
+
+Rename the PC, the convention is to use the name of a famous general (e.g. iroh).
 
 ## Disable automatic actions
 
@@ -30,9 +32,11 @@ The lab-wide general purpose shared drive is called labwide.
 
 We will eventually want a shared drive for storing data. We might decide to set up rclone to copy data periodically (through Windows Task Scheduler) from a local data folder to the data drive -- the idea here is that uploading data directly to the shared drive is slow (and possibly error prone), so we save it locally and back it up periodically.
 
+Open any `.one` file in `G:\Shared drives\labwide\Thorium Onenotes`. This will set up the notebook for future use.
+
 ## Path to code
 
-Create `C:\Users\Dirac\code`. Download [GitHub Desktop](https://desktop.github.com) and clone code from the thorium repo. Your file path should be `code\thorium`. The `jupyter` repository can also be copied into the same directory -- this is where we keep jupyter notebook code. The `hax` repository is our artiq extension, drawing heavily from `jax`.
+Create `C:\Users\dirac\code`. Download [GitHub Desktop](https://desktop.github.com) and clone code from the thorium repo. Your file path should be `code\thorium`. The `jupyter` repository can also be copied into the same directory -- this is where we keep jupyter notebook code. The `hax` repository is our artiq extension, drawing heavily from `jax`.
 
 Use the following credentials to log in to GitHub for the first time.
 
@@ -43,13 +47,13 @@ Please use your own GitHub account to create branches and pull requests. This Gi
 
 ## Python
 
-Download anaconda package manager from https://www.anaconda.com. We will, in the hax era, use anaconda exclusively to manage python environments. Create a new virtual environment called `artiq` following the legacy instructions on the m-labs website (https://m-labs.hk/artiq/manual-legacy/installing.html).
+Download anaconda package manager from https://www.anaconda.com. We will, in the hax era, exclusively use anaconda to manage python environments. Create a new virtual environment called `artiq` following the legacy instructions on the m-labs website (https://m-labs.hk/artiq/manual-legacy/installing.html).
 ```
 $ conda config --prepend channels https://conda.m-labs.hk/artiq-legacy
 $ conda config --append channels conda-forge
 $ conda create -n artiq artiq
 ```
- We refer to the legacy manual because the thorium artiq crate runs on artiq 6.
+We refer to the legacy manual because the thorium artiq crate runs on artiq 6.
 
 With the `artiq` environment active, install the essential python packages: `ipykernel jupyter notebook pyserial twisted pylabrad matplotlib etc`. Use conda install unless it fails, in which case use pip. (It is best to first upgrade pip by running `pip install --upgrade pip`.)
 
@@ -59,7 +63,7 @@ Copy `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` from `labwide\Software\L
 
 ### LabRAD environment variables
 
-Add the following as environment variables. We are not allowed to ask LabRAD why...
+Add the following as environment variables.
 
 - `LABRADNODE`: name of the computer (not the user), e.g. `stonewall`
 - `LABRADPASSWORD`: `lab`
@@ -68,7 +72,7 @@ Add the following as environment variables. We are not allowed to ask LabRAD why
 - `LABRAD_TLS`: `off`
 - `LABRAD_TLS_PORT`: `7643`
 - `LABRAD_TLS_REQUIRED`: `off`
-- `PYTHONPATH`: `C:\Users\Dirac\code`
+- `PYTHONPATH`: `C:\Users\dirac\code`
 
 ### LabRAD web interface
 
