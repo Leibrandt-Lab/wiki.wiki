@@ -36,7 +36,7 @@ Open any `.one` file in `G:\Shared drives\labwide\Thorium Onenotes`. This will s
 
 ## Path to code
 
-Create `C:\Users\dirac\code`. Download [GitHub Desktop](https://desktop.github.com) and clone code from the thorium repo. Your file path should be `code\thorium`. The `jupyter` repository can also be copied into the same directory -- this is where we keep jupyter notebook code. The `hax` repository is our artiq extension, drawing heavily from `jax`.
+Create `C:\Users\dirac\code`. Download [GitHub Desktop](https://desktop.github.com) and clone code from the thorium repo. Your file path should be `code\thorium`. The `jupyter` repository can also be copied into the same directory -- this is where we keep jupyter notebook code. Finally, copy the `shell_scripts` repo into the same directory -- this is where we keep useful shortcut scripts to save time. The `hax` repository is our artiq extension, drawing heavily from `jax`.
 
 Use the following credentials to log in to GitHub for the first time.
 
@@ -76,14 +76,14 @@ Add the following as environment variables.
 
 ### LabRAD web interface
 
-The LabRAD web browser interface is accessible in a Chromium window at `localhost:7667` upon running `scalabrad-0.8.3\bin\labrad.bat` and `scalabrad-web-server-2.0.5\bin\labrad.bat`.
+The LabRAD web browser interface is accessible in a Chromium window at `localhost:7667` upon running `scalabrad-0.8.3\bin\labrad.bat` and `scalabrad-web-server-2.0.5\bin\labrad.bat`. This process is automated in the `shell_scripts` repository's `run_labrad.bat` file.
 
 The password for the LabRAD web browser interface is the LABRADPASSWORD environment variable (or blank in some cases). The username is blank. 
 
 ## Visual Studio Code
 
-Install [Visual Studio Code](https://code.visualstudio.com/). 
+Install [Visual Studio Code](https://code.visualstudio.com/).
 
 1. Under Extensions install the Python extension. 
 2. "Open" the code folder in the explorer for modules to show up correctly.
-3. From the File tab, open Preferences - Settings. Search for venv and use `C:\Users\Dirac\.venv` as the venv path. Use `C:\Users\Dirac\.venv\code3\Scripts\python.exe` as the default interpreter path.
+3. From the File tab, open Preferences - Settings. Search for venv and use `C:\Users\Dirac\.venv` as the venv path. Use `C:\Users\Dirac\.venv\artiq\Scripts\python.exe` as the default interpreter path.
