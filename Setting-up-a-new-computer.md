@@ -57,6 +57,8 @@ We refer to the legacy manual because the thorium artiq crate runs on artiq 6.
 
 With the `artiq` environment active, install the essential python packages: `ipykernel jupyter notebook pyserial twisted pylabrad matplotlib etc`. Use conda install unless it fails, in which case use pip. (It is best to first upgrade pip by running `pip install --upgrade pip`.)
 
+Install [Tray Launcher](https://github.com/Leibrandt-Lab/wiki/wiki/Tray-Launcher) and load all basic batch scripts.
+
 ## LabRAD
 
 Copy `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` from `labwide\Software\LabRAD` into the `C:\Program Files` directory. Install [Java](https://www.java.com/en/download/). Install the version of Chromium in `labwide\Software\LabRAD`.
