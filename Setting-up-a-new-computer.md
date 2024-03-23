@@ -61,7 +61,7 @@ Install [Tray Launcher](https://github.com/Leibrandt-Lab/wiki/wiki/Tray-Launcher
 
 ## LabRAD
 
-Copy `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` from `labwide\Software\LabRAD` into the `C:\Program Files` directory. Install [Java](https://www.java.com/en/download/). Install the version of Chromium in `labwide\Software\LabRAD`.
+Further information on labrad can be found in the corresponding section of the wiki. Copy `scalabrad-0.8.3` and `scalabrad-web-server-2.0.5` from `labwide\Software\LabRAD` into the `C:\Program Files` directory. Install [Java](https://www.java.com/en/download/). Install the version of Chromium in `labwide\Software\LabRAD`.
 
 ### LabRAD environment variables
 
