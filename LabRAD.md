@@ -6,13 +6,13 @@ Labrad servers are python classes that inherit from the `LabradServer` class. Th
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/ae4e2e82-bd03-4291-b927-276f06125ed7)
 
-Servers are the fundamental object of labrad.
+A labrad server usually communicates with one experimental device, e.g. a voltage supply. Commands are programmed into servers to e.g. set the supplied voltage or read back the current voltage. Server commands can be called through the labrad connection object (see jupyter notebook code below).
 
 ### Asynchronous programming and twisted
 
-Labrad runs on the twisted module under the hood. Twisted facilitates asynchronous, callback-based programming, where instead of having blocking code in your program or using threads to run blocking code, you have functions that return immediately and then begin a callback chain when data is available. Let's parse that some. 
+Labrad runs on twisted. The twisted python module facilitates "asynchronous, callback-based programming, where instead of having blocking code in your program or using threads to run blocking code, you have functions that return immediately and then begin a callback chain when data is available". Let's parse that some. 
 
-Imagine you are writing code to stabilize the temperature of three electronic devices. You command three very slow ADCs that can read the temperature of each electronic device and a resistive heating element for each device. The simplest code would schematically resemble the following.
+Suppose you are writing code to stabilize the temperature of three devices. You have access to three very slow ADCs and three resistive heating elements, one for each laser diode. The simplest code would schematically resemble the following.
 
 ```
 while True:
@@ -27,7 +27,7 @@ while True:
     ...
 ```
 
-While this is perfectly executable python code, it is slower than is strictly necessary. The `device1_get_temp()` call takes ages to return a result because your ADCs are slow and blocks the second feedback sequence (addressing the second device) from executing. This is called a blocking call or blocking code. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's [deferred](https://docs.twistedmatrix.com/en/stable/core/howto/defer.html) construct allows. In particular, we write the `get_temp` function to return a deferred (see `inlineCallbacks` later).
+While this is perfectly executable python code, it is slower than is strictly necessary. The `device1_get_temp()` call takes ages to return a result (the ADCs are slow) and blocks the next feedback sequence, addressing the second device, from executing. This is called a blocking call or blocking code. Ideally we would somehow run each feedback sequence in parallel. This is precisely what twisted's [deferred](https://docs.twistedmatrix.com/en/stable/core/howto/defer.html) construct allows. In particular, we write the `get_temp` function to return a deferred (see `inlineCallbacks` later).
 
 ```
 while True:
@@ -41,7 +41,7 @@ while True:
     ...
 ```
 
-The deferred `T1_def` can be thought of as a placeholder for the ADC's temperature reading. The script runs `T1_def = device1_get_temp()` without waiting for a response from the ADC and schedules the next couple of lines to run when the ADC returns a temperature reading. This allows twisted's director (called the reactor) to proceed to the following lines of code without delay and thereby request temperature readings from many devices in quick succession. When the first ADC finally returns a temperature reading, it is said the deferred "fires" and the twisted's reactor promptly runs the associated callback (or callback chain) before continuing on. The advantage of querying each slow-to-return ADC simultaneously is clear -- we are **waiting in parallel**. This approach is especially powerful in the case of a large number of slow ADCs or, better, in the case of many different lab devices communicating with a single PC simultaneously.
+The deferred `T1_def` can be thought of as a placeholder for the ADC's temperature reading. The script runs `T1_def = device1_get_temp()` without waiting for a response from the ADC and schedules the next couple of lines to run when the ADC returns a temperature reading. This allows twisted's director (called the reactor) to proceed to the following lines of code without delay and thereby request temperature readings from all of the ADCs in quick succession. When the first ADC finally returns a temperature reading, the deferred "fires" and twisted's reactor promptly runs the associated callback (or callback chain) before continuing on. The advantage of querying each slow-to-return ADC simultaneously is clear -- we are **waiting in parallel**. This approach is especially powerful in the case of a large number of slow ADCs or, more generally, in the case of many different lab devices communicating with a network of PCs simultaneously.
 
 ## Server Example
 
@@ -49,9 +49,9 @@ The simplest and most transparent example of a labrad server is `dlc_base_server
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/308d9082-490f-4dbe-9a4f-c8962f1d01d5)
 
-The `inlineCallbacks` decorator is best described in the [twisted documentation](https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). In short, the `inlineCallbacks` decorator allows one to write code around a deferred as though it is an ordinary variable. Do not be fooled: the deferred is being treated by the reactor in exactly the same way as the slow ADC example above. Importantly, `inlineCallbacks` always returns a deferred when fed a generator in the form of a yield, such that the reactor will treat the wrapped function asynchronously. This applies equally to the `setting` decorator which derives from `inlineCallbacks`. When returning values with either decorator, the `returnValue` function is preferred for clarity despite the fact that an ordinary `return` will work identically in python 3. (The motivated reader is encouraged to learn about Signals and ErrBacks.)
+The `inlineCallbacks` decorator is best described in the [twisted documentation](https://twisted.org/documents/13.2.0/api/twisted.internet.defer.inlineCallbacks.html). In short, the `inlineCallbacks` decorator allows one to write code around a deferred as though it is an ordinary variable. Do not be fooled: the deferred is being treated by the reactor in exactly the same way as the slow ADC example above. Crucially, `inlineCallbacks` always returns a deferred when fed a generator in the form of a yield, such that the reactor will treat the wrapped function asynchronously. This applies equally to the `setting` decorator which derives from `inlineCallbacks`. When returning values with either decorator, the `returnValue` function is preferred for clarity despite the fact that an ordinary `return` will work identically in python 3. (The motivated reader is encouraged to learn about Signals and ErrBacks.)
 
-The setting decorator is reserved for frontend server functions. For example, we have a setting to get the current piezo voltage in `dlc_base_server`. It is possible to access settings / server functions through the labrad connection object as seen below.
+The setting decorator is reserved for frontend server functions. For example, we have a setting to get the current piezo voltage in `dlc_base_server`. It is possible to access settings / server functions through the labrad connection object as seen below. Multiple labrad connections can be made to the same labrad node. The node's ip address is specified by the `host` kwarg when creating a connection. In particular, any labrad node on the local network can be accessed by any PC connected to the local network, such that it is possible to control any device from any lab computer.
 
 ![image](https://github.com/Leibrandt-Lab/wiki/assets/134661263/73111448-9fcc-4643-9d8e-3fec3b14d381)
 
@@ -84,4 +84,4 @@ The web interface serves a number of functions. Perhaps the most important is it
 
 ## Labrad's datavault and parametervault
 
-Labrad also has a framework for recording data and parameters upon running an experiment. It is yet to be seen whether we will use these functionalities or rely on the equivalents in artiq... There is also scriptscanner which is labrad's artiq_dashboard, but we might decide to run artiq experiments unless this is necessary -- not too hard to set up IIRC.
+Labrad also has a framework for recording data and parameters upon running an experiment. It is yet to be seen whether we will use these functionalities or rely on the equivalents in artiq... There is also scriptscanner which is labrad's analog to artiq's scheduler. We might decide to run artiq experiments unless scriptscanner offers a specific advantage -- not too hard to set up IIRC.
