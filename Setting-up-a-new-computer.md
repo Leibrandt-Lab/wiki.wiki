@@ -89,3 +89,7 @@ Install [Visual Studio Code](https://code.visualstudio.com/).
 1. Under Extensions install the Python extension. 
 2. "Open" the code folder in the explorer for modules to show up correctly.
 3. From the File tab, open Preferences - Settings. Search for venv and use `C:\Users\dirac\.venv` as the venv path. Use `C:\Users\dirac\.venv\artiq\Scripts\python.exe` as the default interpreter path.
+
+## rclone (in progress)
+
+Download the 64-bit Intel/AMD binary for rclone (https://rclone.org/downloads/)
