@@ -97,7 +97,7 @@ Download the 64-bit Intel/AMD binary for rclone (https://rclone.org/downloads/)
 1. Extract the files into a folder named rclone, move the folder to C:\Program Files.
 2. Download rclone.conf and rclone_sync.bat from the shell scripts section of github.
 3. Start command prompt, navigate to the rclone folder and enter: start rclone.
-4. Add C:\Program Files\rclone to PATH environmental variables.
+4. Add `C:\Program Files\rclone` to PATH environmental variables.
 5. Move rclone.conf to C:\Users\admin\AppData\Roaming\rclone\
 6. Create a pcdata in C:\ (Or anywhere else of your choosing, just make sure that the rclone task starts in that directory).
 6. Schedule a new task, selecting appropriate scheduling. Under actions, create a new action implementing rclone_sync.bat and start off in the location above the pcdata folder. Now, any files stored in pcdata will be copied over to the data folder in the labwide google drive. 
