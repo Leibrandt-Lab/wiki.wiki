@@ -78,9 +78,11 @@ call activate.bat
 CALL conda.bat activate artiq && start pythonw -m labrad.node -w "lab"
 ```
 
-_Note: This batch file, named_ run_labrad.bat, _can be found on any of the lab's computers._
+_Note: This batch file, named `run_labrad.bat`, can be found on any of the lab's computers.
 
-In this case we run the node in the `artiq` anaconda environment. The password for the labrad web browser interface is the `LABRADPASSWORD` environment variable (or blank in some cases). The username is blank.
+In this case we run the node in the `artiq` anaconda environment (by opening an Anaconda Command Prompt).
+
+Once this is done, we can access the LabRAD web browser interface by opening a Chromium window and typing `localhost:7667`. The password for the labrad web browser interface is the `LABRADPASSWORD` environment variable (or blank in some cases). The username is blank.
 
 The web interface serves a number of functions. Perhaps the most important is it allows one to run and stop servers: `http://localhost:7667/nodes`. This interface is only a convenience: one may run servers in an anaconda prompt by activating the artiq environment (or in an ordinary command prompt in the case of a local python install) and running `python path_to_server/server.py`.
 
