@@ -78,7 +78,7 @@ call activate.bat
 CALL conda.bat activate artiq && start pythonw -m labrad.node -w "lab"
 ```
 
-_Note: This batch file, named_ run_labrad.bat_, can be found on any of the lab's computers._
+_Note: This batch file, named_ run_labrad.bat, _can be found on any of the lab's computers._
 
 In this case we run the node in the `artiq` anaconda environment. The password for the labrad web browser interface is the `LABRADPASSWORD` environment variable (or blank in some cases). The username is blank.
 
