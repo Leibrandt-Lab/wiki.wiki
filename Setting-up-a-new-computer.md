@@ -1,5 +1,13 @@
 ## User setup
 
+Select "Work Use" instead of "Personal Use"
+
+Select "I don't have a key"
+
+Select "Windows 11 Pro"
+
+Select "Custom Install"
+
 Don't sign in to a Microsoft account at startup, make an offline account instead.
 
 Username: dirac (lowercase!)\
