@@ -15,6 +15,12 @@ Password: refer to B171 whiteboard
 
 Rename the PC, the convention is to use the name of a famous general (e.g. iroh).
 
+## OneDrive
+
+Open the OneDrive application, and select "Run as Administrator"
+
+Log into any member's Outlook Account
+
 ## Disable automatic actions
 
 Disable the sleep / hibernate actions.
