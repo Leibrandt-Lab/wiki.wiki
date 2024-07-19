@@ -1,19 +1,10 @@
 ## User setup
 
-Select "Work Use" instead of "Personal Use"
+Sign in with the lab's Microsoft account (sign-in info below):
+Email: dirac_leibrandtlab@outlook.com
+Password: NVc3nt3r
 
-Select "I don't have a key"
-
-Select "Windows 11 Pro"
-
-Select "Custom Install"
-
-Don't sign in to a Microsoft account at startup, make an offline account instead.
-
-Username: dirac (lowercase!)\
-Password: refer to B171 whiteboard
-
-Rename the PC, the convention is to use the name of a famous general (e.g. iroh).
+Rename the PC, the convention is to use the name of a ship from Star Wars (e.g. Star Destroyer).
 
 ## OneDrive
 
