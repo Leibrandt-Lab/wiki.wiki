@@ -1,8 +1,10 @@
 ## User setup
 
 Sign in with the lab's Microsoft account (sign-in info below):
-Email: dirac_leibrandtlab@outlook.com
-Password: NVc3nt3r
+
+>Email: dirac_leibrandtlab@outlook.com
+
+>Password: NVc3nt3r
 
 Rename the PC, the convention is to use the name of a ship from Star Wars (e.g. Star Destroyer).
 
