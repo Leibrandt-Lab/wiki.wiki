@@ -108,3 +108,13 @@ Download the 64-bit Intel/AMD binary for rclone (https://rclone.org/downloads/)
 5. Move rclone.conf to `C:\Users\Username\AppData\Roaming\rclone\`
 6. Create a pcdata in C:\ (Or anywhere else of your choosing, just make sure that the rclone task starts in that directory).
 6. Schedule a new task, selecting appropriate scheduling. Under actions, create a new action implementing rclone_sync.bat and start off in the location above the pcdata folder. Now, any files stored in pcdata will be copied over to the data folder in the labwide google drive. 
+
+## SOLIDWORKS 2023
+
+Download the SOLIDWORKS 2023 installer from here: [https://ucla.box.com/s/w2j22sp6x7nhd5fisrvusvsq16xs1tbr](https://ucla.box.com/s/w2j22sp6x7nhd5fisrvusvsq16xs1tbr)
+
+When installing, you will need these two things:
+
+>**Serial:** 9710 0022 3557 8119 P7FV WK3H
+
+>**License server:** 25734@sw.pa.ucla.edu
