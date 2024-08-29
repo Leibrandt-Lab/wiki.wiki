@@ -1,0 +1,1 @@
+To access the INFLUXDB data, sign into https://cloud2.influxdata.com/signup with the thorium.throwaway@gmail.com (google account not email). Then click on buckets on the left hand side. From there you can select the needed bucket and measurement. 
