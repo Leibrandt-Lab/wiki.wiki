@@ -10,5 +10,5 @@ Nearly all lab computers are on a local network via our lab's wi-fi router. This
 # Accessing the Lab Dashboard
 We are in the process of making a local website where you can view both the current status of lab conditions as well as past historical log data. We are dubbing this the Lab Dashboard. 
 1. To access it, because it is a local website (intranet, not internet), you will first need to connect to the lab's local network using the VPN
-2. Once connected, type [http://132.163.82.139:20002/](http://132.163.82.139:20002/) into your web browser's url address bar
+2. Once connected, type [http://10.94.2.137:20002/](http://10.94.2.137:20002/) into your web browser's url address bar
 3. You should now be viewing the lab dashboard!
