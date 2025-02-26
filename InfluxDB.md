@@ -1,6 +1,6 @@
 Note: This will change a bit when everything is moved locally.
 ## Accessing Data
-To access the InlfuxDB data, sign into https://cloud2.influxdata.com/signup with the thorium.throwaway@gmail.com (google account not email). Then click on buckets on the left hand side. From there you can select the needed bucket and measurement in the data explorer. For information about the format of data storage, refer to the data organization section of InfluxDB: https://docs.influxdata.com/influxdb/v2/get-started/. Queried data can also be downloaded as a csv from the data explorer.
+To access the InfluxDB data, sign into https://cloud2.influxdata.com/signup with the thorium.throwaway@gmail.com (google account not email). Then click on buckets on the left hand side. From there you can select the needed bucket and measurement in the data explorer. For information about the format of data storage, refer to the data organization section of InfluxDB: https://docs.influxdata.com/influxdb/v2/get-started/. Queried data can also be downloaded as a csv from the data explorer.
 
 ## Python setup
 
@@ -10,7 +10,7 @@ Windows computers may see a `FlightUnavailable` error when reading from the data
 
 ## Getting data from influx
 
-Do not use spaces naming measurements or fields, SQL is somehow unable to accept when variable names have spaces. The syntax for getting data is 
+Do not use spaces or dashes or underscores naming measurements or fields, SQL is somehow unable to accept when variable names have these characters. The syntax for getting data is 
 ```
 table = client.query("""Select * from sensor0""", language='sql')
 ```
@@ -44,12 +44,12 @@ client = InfluxDBClient3(
 Writing data to influx requires specifying the database, the measurement, and the field in the form of a `Point` object. This `Point` is then uploaded to influx.
 
 ```
-data_float = 1234.5678
+temperature = 20.
 database="Thermal Data"
-measurement_name="sensor0"
-field_name="temperature_celsius"
-point = (Point(measurement_name).field(field_name, data_float))
-client.write(database=database, record=point)
+measurement_name="PT104"
+field_name="tcprobe" + str(probe_idx) # probe_idx = 1, 2, 3, 4
+point = (Point(measurement_name).tag("probe", probe_idx).field(field_name, temperature))
+yield self.influx_client.write(database=database, record=point)
 ```
 
 ## Example of Writing Data
