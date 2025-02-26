@@ -39,7 +39,7 @@ client = InfluxDBClient3(
 )
 ```
 
-### Writing data to influx
+## Writing data to influx
 
 Writing data to influx requires specifying the database, the measurement, and the field in the form of a `Point` object. This `Point` is then uploaded to influx.
 
