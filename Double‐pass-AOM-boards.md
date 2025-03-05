@@ -95,7 +95,7 @@ With the drive frequency set to the AOM's center frequency, adjust the angle of 
 
 https://github.com/user-attachments/assets/6f126bc7-5180-4a73-ae3a-6a3d62a86d1f
 
-Maximize diffraction into the first order (in this case it is to the left of the zeroth order). We recommend keeping the rf power low during alignment, however it is important to compare the observed diffraction efficiency at maximum rf power to the datasheet. At maximum efficiency, a diffraction pattern (either a hole or a vertical stripe pattern) is visible on the carrier. This indicates that the AOM is diffracting well. Note that the optical power into the diffracted orders will increase with rf power into the AOM and then decrease past an optimum (near the rf power listed in the AOM's datasheet). Avoid driving the AOM past the optimum rf power.\
+Maximize diffraction into the first order (in this case it is to the left of the zeroth order). We recommend keeping the rf power low during alignment, however it is important to compare the observed diffraction efficiency at maximum rf power to the datasheet. At maximum efficiency, a diffraction pattern (either a hole or a vertical stripe pattern) is visible on the carrier. This indicates that the AOM is diffracting well. Note that the optical power into the diffracted orders will increase with rf power into the AOM and then decrease past an optimum (near the rf power listed in the AOM's datasheet). Avoid driving the AOM past the optimum rf power.
 
 Ensure that the AOM diffracts well across the frequency range listed in the datasheet. If not, it can be necessary to fine adjust using the input couplers. Ensure that the diffracted beam does not clip at the lowest and highest diffraction angles (i.e. the lowest and highest rf frequencies). Once this first pass is aligned and behaving according to the datasheet, it is appropriate to move on to the second pass.
 
@@ -103,12 +103,12 @@ Ensure that the AOM diffracts well across the frequency range listed in the data
 
 Essentially the same procedure as that outlined above for the undiffracted beam is followed to get the second pass to ``follow" the first pass. It should be easy to get diffraction into the second order but careful adjustment of the movable cateye mirror and the cateye is required to have this happen over the entire bandwidth of the AOM. In particular, the retroreflected beam can only be fiber coupled well across the entire bandwidth if it follows the incident beam nearly perfectly. A few tips to help:
 
-1) Ensure that the beam is following the diagram shown above at every alignment iteration.\
+1) Ensure that the beam is following the diagram shown above at every alignment iteration.
 
 2) Do a scan over ~8 frequencies across the bandwidth to observe the beam paths simultaneously at all drive frequencies. Check that the input and retroreflected beam(s) are pairwise matched up over the entire path from the vertical pickoff to the cateye. 
-\
 
-3) At the end of iterations, if you are close but struggling to reach spec at the very ends, adjust the last input coupler to maximize power into the second order. This is not advised initially because you can end up misaligning the first pass while aligning the second.\
+
+3) At the end of iterations, if you are close but struggling to reach spec at the very ends, adjust the last input coupler to maximize power into the second order. This is not advised initially because you can end up misaligning the first pass while aligning the second.
 
 
 
