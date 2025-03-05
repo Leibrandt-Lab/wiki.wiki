@@ -103,12 +103,12 @@ Ensure that the AOM diffracts well across the frequency range listed in the data
 
 Essentially the same procedure as that outlined above for the undiffracted beam is followed to get the second pass to ``follow" the first pass. It should be easy to get diffraction into the second order but careful adjustment of the movable cateye mirror and the cateye is required to have this happen over the entire bandwidth of the AOM. In particular, the retroreflected beam can only be fiber coupled well across the entire bandwidth if it follows the incident beam nearly perfectly. A few tips to help:
 
-1) Ensure that the beam is following the diagram shown above at every alignment iteration.\\
+1) Ensure that the beam is following the diagram shown above at every alignment iteration.\
 
 2) Do a scan over ~8 frequencies across the bandwidth to observe the beam paths simultaneously at all drive frequencies. Check that the input and retroreflected beam(s) are pairwise matched up over the entire path from the vertical pickoff to the cateye. 
-\\
+\
 
-3) At the end of iterations, if you are close but struggling to reach spec at the very ends, adjust the last input coupler to maximize power into the second order. This is not advised initially because you can end up misaligning the first pass while aligning the second.\\
+3) At the end of iterations, if you are close but struggling to reach spec at the very ends, adjust the last input coupler to maximize power into the second order. This is not advised initially because you can end up misaligning the first pass while aligning the second.\
 
 
 
