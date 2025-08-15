@@ -1,6 +1,19 @@
 # Ordering
-Gas cylinders are ordered through the university and are paid for using a recharge ID. To place an order, email cylinder@mdds.ucla.edu and let them know which type of gas and what grade you wish to purchase.
+Gas cylinders are ordered through the university and are paid for using a recharge ID. To place an order, 
 
-> Leibrandt Lab's Recharge ID: 5L9H
+* Email cylinder@mdds.ucla.edu and 
 
-> Room that the gas is stored in: Knudsen A-206
+* Let them know which type of gas and what grade you want
+
+* Use Leibrandt Lab's Recharge ID: 5L9H
+
+* Room that the gas is stored in: Knudsen A-206
+
+# Types of Gas
+We typically stock 3 gases: helium, argon, and nitrogen. The helium and argon are typically of ultra-high purity (99.999%), while the nitrogen is typically industrial grade.
+* Helium Ultra-High Purity (UHP) size 200
+  * Primarily used for performing helium leak checks
+* Argon Ultra-High Purity (UHP) size 200
+  * Primarily used for backfilling vacuum chambers to keep them "dry" (i.e. prevent water vapor from entering)
+* Nitrogen Industrial size 200
+  * Primarily used for drying parts during the final stage of cleaning (i.e. alcohol step) to promote quicker drying and avoid water spots
