@@ -11,12 +11,13 @@ As stated above, the purpose of the clean room is to remove any kinds of contami
 ### 1) Component Preparation
 Most of the time, vacuum components will be brought into the clean room for various reasons (i.e. examination of electrode pins for tolerancing, assembly of vacuum components) and thus should be cleaned prior to entering the room. The general procedure to clean vacuum components is as follows: 
 
-1) Wash with water from the sink in the back of A lab for ~20 minutes 
-2) Wash with soapy water (SimplyGreen or Alconox) for ~20 minutes and rinse well with deionized water 
-3) In a clean container (a container that has already gone through this process), place the component with deionized water into the wire basket inside the sonicator (located in the back of the A lab by the sink) and fill the sonicator with sink water until the sonicator is filled approximately halfway. To drain the sonicator, use the valve located on the right-handed side of the instrument to drain back into the sink. Power on the sonicator, and allow it to run for ~15 minutes (if the noise is bothersome, switch the frequency to 80 kHz instead of 30 kHz). **Be advised, for delicate parts such as gold plated components, use a more delicate setting on the sonicator as it can damage the gold plating.** 
-4) After the sonicator bath, rinse the components with acetone for ~20 minutes (dispose of solvent in properly labeled container under the sink, if the container is full, look for another container that does not contain any other solvent and label that new container with the solvent that was disposed of) 
-5) Rinse the component with isopropanol alcohol (or ethanol, just some fast evaporating alcohol that can absorb water to ensure the surface of the component is dry)
-6) Take the component (with gloved hands) to the opposite corner of the lab where the gas cylinders are located and dry the components further with a dry gas (i.e. nitrogen)
+In a clean container (a container that has already gone through this process), place the component with deionized water or solvent into the wire basket inside the sonicator (located in the back of the A lab by the sink) and fill the sonicator with sink water until the sonicator is filled approximately halfway. To drain the sonicator, use the valve located on the right-handed side of the instrument to drain back into the sink. Power on the sonicator, and allow it to run for ~15 minutes (if the noise is bothersome, switch the frequency to 80 kHz instead of 30 kHz). **Be advised, for delicate parts such as gold plated components, use a more delicate setting on the sonicator as it can damage the gold plating.**
+
+1) Sonicate with water from the sink in the back of A lab for ~20 minutes 
+2) Sonicate with soapy water (SimplyGreen or Alconox) for ~20 minutes and rinse well with deionized water 
+3) After the sonicator bath, sonicate the components with acetone for ~20 minutes (dispose of solvent in properly labeled container under the sink, if the container is full, look for another container that does not contain any other solvent and label that new container with the solvent that was disposed of) 
+4) Rinse the component with isopropanol alcohol (or ethanol, just some fast evaporating alcohol that can absorb water to ensure the surface of the component is dry)
+5) Take the component (with gloved hands) to the opposite corner of the lab where the gas cylinders are located and dry the components further with a dry gas (i.e. nitrogen)
 
 At this point, one can bake the parts in an oven located in the mechanical room of the A lab (more details needed here) and the parts are now ready to be brought into the clean room. 
 
