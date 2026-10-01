@@ -1,5 +1,15 @@
 Labrad is great! (If you know how to use it.) An operational understanding is sufficient for most purposes.
 
+# Addendum - LabRad for dummies called Nick, writte by Nick
+
+Step 1: run
+
+windows cmd : C:\Users\Dirac\anaconda3\envs\artiq\Scripts\launcher.exe run
+
+
+
+Step2: use tray launcher to launch
+
 ## Labrad servers
 
 Labrad servers are python classes that inherit from the `LabradServer` class. There are various "base" servers that inherit from `LabradServer`. These are meant to be derived from and should not be run directly, e.g. `serial_device_server`, `tcp_server`, or `hv500_base_server` (all located in `thorium\control\servers`). Servers that are meant to be run directly will have node information in a multiline comment above all the code, as shown below. The comment, although invisible to the python compiler, indicates that the server is to be loaded into the labrad web interface (see the following section).
